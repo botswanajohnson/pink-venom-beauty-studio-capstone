@@ -1,8 +1,7 @@
 
 
-
 /* Pink Venom Beauty Studio */
-/* Final Capstone Project - Luxury Website */
+/* Final Capstone Project */
 
 /* Luxury fonts */
 @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Great+Vibes&family=Montserrat:wght@400;500;600;700&family=Pinyon+Script&family=Playfair+Display:wght@400;600;700&display=swap');
@@ -19,13 +18,13 @@
     --card: #171015;
 }
 
-/* Main page settings */
+/* Main page */
 * {
     box-sizing: border-box;
 }
 
 body {
-    background-color: var(--black);
+    background: var(--black);
     color: var(--white);
     font-family: 'Montserrat', sans-serif;
     margin: 0;
@@ -37,7 +36,6 @@ button {
     cursor: pointer;
 }
 
-/* Main website container */
 #app.container {
     width: 100%;
     max-width: none;
@@ -46,88 +44,82 @@ button {
     padding: 0;
 }
 
-/* Navigation bar */
+/* Navigation */
 .pv-navbar {
-    background-color: #050406;
-    border-bottom: 2px solid var(--gold);
-    padding: 14px 32px;
     width: 100%;
+    padding: 12px 26px;
+    background: #050406;
+    border-bottom: 2px solid var(--gold);
     position: relative;
     z-index: 10;
 }
 
 .pv-nav-container {
-    width: min(1580px, 100%);
-    margin: 0 auto;
+    width: 100%;
+    max-width: 1580px;
+    margin: auto;
     display: flex;
-    align-items: center;
     justify-content: space-between;
-    gap: 26px;
+    align-items: center;
+    gap: 22px;
 }
 
-/* Small Pink Venom logo */
 .pv-brand {
-    background: transparent;
-    border: none;
+    position: relative;
+    min-width: 220px;
     padding: 0;
+    border: none;
+    background: transparent;
     display: flex;
     flex-direction: column;
     align-items: center;
-    justify-content: center;
-    min-width: 230px;
-    position: relative;
     line-height: 1;
 }
 
 .pv-brand-crown {
     position: absolute;
-    top: -8px;
+    top: -9px;
     left: 52%;
     color: var(--gold);
-    font-size: 24px;
+    font-size: 22px;
 }
 
 .pv-brand-name {
-    font-family: 'Great Vibes', cursive;
-    font-size: 47px;
     color: var(--pink-bright);
+    font-family: 'Great Vibes', cursive;
+    font-size: 46px;
     white-space: nowrap;
     text-shadow:
         0 2px 0 var(--pink-dark),
-        0 0 15px rgba(232, 0, 117, 0.38);
+        0 0 15px #E8007566;
 }
 
 .pv-brand-subtitle {
-    font-family: 'Cinzel', serif;
     color: var(--gold);
+    font-family: 'Cinzel', serif;
     font-size: 12px;
-    font-weight: 600;
-    letter-spacing: 5px;
-    margin-top: -4px;
+    letter-spacing: 4px;
+    margin-top: -3px;
 }
 
-/* Navigation links */
 .pv-nav-links {
     display: flex;
     flex-wrap: wrap;
-    align-items: center;
     justify-content: center;
-    gap: 19px;
+    gap: 18px;
 }
 
 .pv-navbar .nav-link {
-    display: inline-block;
-    background: transparent;
+    margin: 0;
+    padding: 10px 2px;
     border: none;
     border-bottom: 3px solid transparent;
-    color: #F7F1F4 !important;
+    background: transparent;
+    color: white !important;
     font-family: 'Montserrat', sans-serif;
     font-size: 16px;
     font-weight: 500;
-    margin: 0;
-    padding: 10px 3px;
-    text-decoration: none;
-    transition: all 0.2s ease;
+    transition: color .2s, border-color .2s;
 }
 
 .pv-navbar .nav-link:hover,
@@ -136,77 +128,62 @@ button {
     border-bottom-color: var(--pink);
 }
 
-/* Navigation booking button */
 .pv-nav-book {
-    background: transparent;
+    padding: 13px 18px;
     border: 2px solid var(--gold);
-    border-radius: 14px;
-    padding: 15px 19px;
+    border-radius: 13px;
+    background: transparent;
     color: var(--gold-light);
     font-family: 'Montserrat', sans-serif;
-    font-size: 15px;
     font-weight: 600;
     white-space: nowrap;
-    transition: all 0.2s ease;
+    transition: background .2s, color .2s;
 }
 
 .pv-nav-book:hover {
-    background-color: var(--gold);
+    background: var(--gold);
     color: var(--black);
 }
 
-/* Homepage artwork */
-/* The original image includes the logo and service cards */
+/* Seamless panoramic homepage */
 .pv-home {
     position: relative;
     width: 100%;
-    aspect-ratio: 1774 / 789;
     margin: 0;
     padding: 0;
     overflow: hidden;
-    background-color: #080308;
-
-    background-image:
-        url("images/pink-venom-luxury-homepage.png");
-
-    background-size: 100% auto;
-    background-position: center bottom;
-    background-repeat: no-repeat;
+    background: var(--black);
 }
 
-/* Hero section */
-/* The artwork already provides the visual design */
+/* Remove all duplicate backgrounds */
+.pv-home::before,
+.pv-home::after {
+    display: none;
+}
+
+/* Full-width panoramic artwork */
 .pv-hero {
-    position: absolute;
-    inset: 0;
+    position: relative;
     width: 100%;
+    aspect-ratio: 1914 / 705;
     min-height: 0;
     margin: 0;
     padding: 0;
     display: block;
-    overflow: hidden;
-    background: transparent;
+
+    background:
+        url('images/pink-venom-panoramic.png')
+        center center / contain no-repeat;
 }
 
-/* Hide old unused background layers */
+/* Hide old artwork placeholders */
 .pv-salon-background,
 .pv-snake-art,
 .pv-hero::after {
     display: none;
 }
 
-/* Place working controls over the artwork */
-.pv-hero-content {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    margin: 0;
-    padding: 0;
-    pointer-events: none;
-}
-
-/* These details are already visible in the artwork */
+/* Hide text already included in artwork */
 .pv-hero-crown,
 .pv-hero-title,
 .pv-hero-subtitle,
@@ -214,26 +191,33 @@ button {
     display: none;
 }
 
-/* Invisible clickable area over pictured booking button */
+/* Clickable appointment area */
+.pv-hero-content {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
 .pv-hero-book {
     position: absolute;
-    left: 35.1%;
-    top: 53.4%;
-    width: 26.5%;
-    height: 9%;
+    left: 38.8%;
+    top: 57.5%;
+    width: 22.7%;
+    height: 10%;
+
     margin: 0;
     padding: 0;
 
     background: transparent;
     border: none;
-    border-radius: 12px;
-    box-shadow: none;
-
+    border-radius: 14px;
     color: transparent;
     font-size: 0;
+    box-shadow: none;
 
     pointer-events: auto;
-    cursor: pointer;
 }
 
 .pv-hero-book span {
@@ -242,71 +226,68 @@ button {
 
 .pv-hero-book:hover {
     background: transparent;
-    border: none;
+    color: transparent;
     box-shadow: none;
     transform: none;
+    outline: 2px solid var(--gold-light);
 }
 
-/* Position clickable service areas over the picture */
+/* Clickable service cards */
 .pv-home-services {
     position: absolute;
+    z-index: 2;
     inset: 0;
-    z-index: 3;
-    display: block;
+
     width: 100%;
+    height: 100%;
+
     margin: 0;
     padding: 0;
     pointer-events: none;
 }
 
-/* Reusable clickable service tile */
 .pv-home-tile {
     position: absolute;
-    top: 65.9%;
-    width: 20.2%;
-    height: 28.5%;
+    top: 72.3%;
+    width: 14.5%;
+    height: 20.7%;
 
-    margin: 0;
     padding: 0;
+    margin: 0;
 
     background: transparent;
     border: none;
     border-radius: 16px;
-    box-shadow: none;
 
-    color: transparent;
-    font-size: 0;
     pointer-events: auto;
-
-    transition: outline-color 0.2s ease;
 }
 
-/* First tile - Lash Extensions */
+/* Lash Extensions */
 .pv-home-tile:nth-child(1) {
-    left: 6.3%;
+    left: 19.4%;
 }
 
-/* Second tile - Nail Services */
+/* Nail Services */
 .pv-home-tile:nth-child(2) {
-    left: 49.2%;
+    left: 50.8%;
 }
 
-/* Third tile - Hair Styling */
+/* Hair Styling */
 .pv-home-tile:nth-child(3) {
-    left: 71.1%;
+    left: 66.5%;
 }
 
-/* Fourth tile - Brow Styling */
+/* Brow Styling */
 .pv-home-tile:nth-child(4) {
-    left: 28%;
+    left: 35.1%;
 }
 
-/* The approved picture already has these icons */
+/* Icons are already included in artwork */
 .pv-tile-icon {
     display: none;
 }
 
-/* Keep service names accessible to screen readers */
+/* Accessible service names */
 .pv-tile-name {
     position: absolute;
     width: 1px;
@@ -319,10 +300,9 @@ button {
     border: 0;
 }
 
-/* Hover effect on service areas */
 .pv-home-tile:hover {
     outline: 2px solid var(--pink-bright);
-    outline-offset: -3px;
+    outline-offset: -2px;
 }
 
 /* Other website pages */
@@ -337,8 +317,8 @@ button {
 h1,
 h2 {
     font-family: 'Great Vibes', cursive;
-    color: var(--pink);
     font-weight: 400;
+    color: var(--pink);
     text-align: center;
 }
 
@@ -353,7 +333,6 @@ h3 {
     font-size: 34px;
 }
 
-/* Section introduction */
 .section-intro {
     text-align: center;
     margin-bottom: 35px;
@@ -361,22 +340,22 @@ h3 {
 
 .slogan {
     font-family: 'Playfair Display', serif;
+    font-size: 22px;
     font-style: italic;
     color: var(--gold);
-    font-size: 22px;
     margin-bottom: 30px;
 }
 
 /* Beauty service cards */
 .service-card {
-    background-color: var(--card);
+    height: 100%;
+    padding: 30px 20px;
     border: 1px solid var(--gold);
     border-radius: 15px;
-    padding: 30px 20px;
-    height: 100%;
+    background: var(--card);
     text-align: center;
-    box-shadow: 0 4px 15px rgba(230, 189, 115, 0.1);
-    transition: all 0.2s ease;
+    box-shadow: 0 4px 15px #E6BD731A;
+    transition: transform .2s, border-color .2s;
 }
 
 .service-card:hover {
@@ -396,55 +375,53 @@ h3 {
 
 .service-card .service-price {
     font-family: 'Playfair Display', serif;
-    color: var(--gold-light);
     font-size: 22px;
     font-weight: bold;
+    color: var(--gold-light);
 }
 
 /* Hot pink buttons */
 .btn-pink {
-    background-color: var(--pink);
-    color: var(--white);
+    padding: 12px 25px;
     border: 2px solid var(--pink);
     border-radius: 8px;
-    padding: 12px 25px;
+    background: var(--pink);
+    color: white;
     font-family: 'Montserrat', sans-serif;
     font-weight: 700;
-    transition: all 0.2s ease;
+    transition: background .2s;
 }
 
 .btn-pink:hover {
-    background-color: var(--pink-dark);
+    background: var(--pink-dark);
     border-color: var(--pink-dark);
-    color: var(--white);
-    box-shadow: 0 0 12px rgba(230, 189, 115, 0.5);
+    color: white;
 }
 
 /* Gold outline buttons */
 .btn-gold {
-    background: transparent;
-    color: var(--gold);
+    padding: 12px 25px;
     border: 2px solid var(--gold);
     border-radius: 8px;
-    padding: 12px 25px;
+    background: transparent;
+    color: var(--gold);
     font-weight: 700;
-    transition: all 0.2s ease;
+    transition: background .2s;
 }
 
 .btn-gold:hover {
-    background-color: var(--gold);
+    background: var(--gold);
     color: var(--black);
-    box-shadow: 0 0 12px rgba(230, 189, 115, 0.5);
 }
 
-/* About, Portfolio, Products, and Booking boxes */
+/* About, Portfolio, Products and Booking */
 .about-box {
-    background-color: var(--card);
-    border: 1px solid var(--gold);
-    border-radius: 15px;
-    padding: 35px;
     max-width: 750px;
     margin: 30px auto;
+    padding: 35px;
+    border: 1px solid var(--gold);
+    border-radius: 15px;
+    background: var(--card);
     text-align: center;
 }
 
@@ -454,23 +431,23 @@ h3 {
 
 /* Service detail messages */
 #service-message {
+    margin-top: 25px;
     color: var(--gold-light);
     font-family: 'Playfair Display', serif;
     font-size: 20px;
     text-align: center;
-    margin-top: 25px;
 }
 
 /* Footer */
 .footer {
-    background-color: #100A0E;
-    border-top: 2px solid var(--gold);
     padding: 30px 15px;
+    border-top: 2px solid var(--gold);
+    background: #100A0E;
     text-align: center;
 }
 
 .footer p {
-    color: var(--white);
+    color: white;
     margin: 5px 0;
 }
 
@@ -481,7 +458,7 @@ h3 {
 }
 
 /* Keyboard accessibility */
-.nav-link:focus-visible,
+.pv-navbar .nav-link:focus-visible,
 .pv-brand:focus-visible,
 .pv-nav-book:focus-visible,
 .pv-home-tile:focus-visible,
@@ -489,13 +466,13 @@ h3 {
 .btn-pink:focus-visible,
 .btn-gold:focus-visible {
     outline: 3px solid var(--gold-light);
-    outline-offset: 4px;
+    outline-offset: 3px;
 }
 
-/* Tablet navigation */
+/* Smaller laptops and tablets */
 @media (max-width: 1100px) {
     .pv-navbar {
-        padding: 14px 18px;
+        padding: 12px 16px;
     }
 
     .pv-nav-container {
@@ -505,17 +482,16 @@ h3 {
     }
 
     .pv-nav-links {
-        gap: 15px;
+        gap: 14px;
     }
 
     .pv-nav-book {
-        padding: 11px 16px;
+        padding: 10px 15px;
     }
 }
 
 /* Mobile-friendly homepage */
 @media (max-width: 768px) {
-
     .pv-navbar {
         padding: 12px 10px;
     }
@@ -526,7 +502,7 @@ h3 {
 
     .pv-nav-links {
         width: 100%;
-        gap: 8px 15px;
+        gap: 8px 14px;
     }
 
     .pv-navbar .nav-link {
@@ -535,122 +511,35 @@ h3 {
 
     .pv-nav-book {
         font-size: 14px;
-        padding: 10px 15px;
     }
 
-    /* Use a separate readable mobile layout */
     .pv-home {
-        aspect-ratio: auto;
-        background-image: none;
+        display: block;
         overflow: visible;
     }
 
     .pv-hero {
         position: relative;
-        inset: auto;
         width: 100%;
-        min-height: 460px;
-        padding: 75px 16px;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        text-align: center;
+        aspect-ratio: 1914 / 705;
+        min-height: 0;
+        padding: 0;
 
-        background-image:
-            linear-gradient(
-                rgba(0, 0, 0, 0.72),
-                rgba(0, 0, 0, 0.76)
-            ),
-            url("images/pink-venom-luxury-homepage.png");
-
-        background-size: cover;
-        background-position: center 30%;
-        background-repeat: no-repeat;
+        background:
+            url('images/pink-venom-panoramic.png')
+            center center / contain no-repeat;
     }
 
-    .pv-hero-content {
-        position: relative;
-        inset: auto;
-        width: 100%;
-        height: auto;
-        pointer-events: auto;
-    }
-
-    .pv-hero-crown {
-        display: none;
-    }
-
-    .pv-hero-title {
-        display: block;
-        font-family: 'Great Vibes', cursive;
-        font-size: clamp(62px, 13vw, 95px);
-        line-height: 1.1;
-        color: var(--pink-bright);
-        text-shadow: 0 0 15px var(--pink-dark);
-        margin: 0;
-    }
-
-    .pv-hero-subtitle {
-        display: block;
-        font-family: 'Cinzel', serif;
-        color: var(--gold-light);
-        font-size: 19px;
-        letter-spacing: 5px;
-        margin: 5px 0 20px;
-    }
-
-    .pv-hero-tagline {
-        display: block;
-        font-family: 'Pinyon Script', cursive;
-        color: #FFF0D3;
-        font-size: 38px;
-        line-height: 1.25;
-        margin-bottom: 25px;
-    }
-
-    .pv-hero-book {
-        position: relative;
-        left: auto;
-        top: auto;
-        width: auto;
-        height: auto;
-        display: inline-block;
-        padding: 12px 22px;
-
-        background: linear-gradient(
-            180deg,
-            #F40A84,
-            #BB005B
-        );
-
-        color: var(--white);
-        border: 2px solid var(--gold);
-        border-radius: 12px;
-        font-size: 15px;
-        font-weight: 600;
-        box-shadow: 0 3px 15px rgba(0, 0, 0, 0.4);
-    }
-
-    .pv-hero-book span {
-        display: inline;
-    }
-
-    .pv-hero-book:hover {
-        background: var(--pink-dark);
-        color: var(--white);
-        border: 2px solid var(--gold);
-    }
-
-    /* Real service cards for smaller screens */
     .pv-home-services {
         position: relative;
         inset: auto;
-        width: min(620px, calc(100% - 24px));
+        width: calc(100% - 24px);
+        height: auto;
         margin: 22px auto 35px;
-        padding: 0;
+
         display: grid;
         grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 13px;
+        gap: 12px;
         pointer-events: auto;
     }
 
@@ -660,27 +549,23 @@ h3 {
     .pv-home-tile:nth-child(3),
     .pv-home-tile:nth-child(4) {
         position: relative;
-        top: auto;
-        left: auto;
+        inset: auto;
+
         width: 100%;
         height: auto;
         min-height: 130px;
         padding: 15px 8px;
-
-        background: #080608;
-        border: 2px solid var(--gold);
-        border-radius: 15px;
-        color: var(--white);
 
         display: flex;
         flex-direction: column;
         align-items: center;
         justify-content: center;
         gap: 8px;
-    }
 
-    .pv-home-tile:hover {
-        border-color: var(--pink-bright);
+        border: 2px solid var(--gold);
+        border-radius: 15px;
+        background: #080608;
+        color: white;
     }
 
     .pv-tile-icon {
@@ -701,31 +586,24 @@ h3 {
         position: static;
         width: auto;
         height: auto;
-        margin: 0;
         padding: 0;
+        margin: 0;
         overflow: visible;
         clip: auto;
         white-space: normal;
-
-        color: var(--white);
-        font-family: 'Montserrat', sans-serif;
         font-size: 14px;
         font-weight: 600;
+        color: var(--gold-light);
         text-align: center;
     }
 
     .pv-inner-page {
         padding-top: 35px;
     }
-
-    .service-card {
-        margin-bottom: 15px;
-    }
 }
 
 /* Small phones */
 @media (max-width: 480px) {
-
     .pv-navbar .nav-link {
         font-size: 12px;
         padding: 7px 2px;
@@ -733,29 +611,6 @@ h3 {
 
     .pv-nav-links {
         gap: 5px 12px;
-    }
-
-    .pv-hero {
-        min-height: 420px;
-        padding: 60px 12px;
-    }
-
-    .pv-hero-title {
-        font-size: 65px;
-    }
-
-    .pv-hero-subtitle {
-        font-size: 16px;
-        letter-spacing: 4px;
-    }
-
-    .pv-hero-tagline {
-        font-size: 31px;
-    }
-
-    .pv-hero-book {
-        padding: 11px 15px;
-        font-size: 14px;
     }
 
     .pv-home-services {
@@ -775,11 +630,10 @@ h3 {
     }
 }
 
-/* Respect reduced-motion preferences */
+/* Reduced motion accessibility */
 @media (prefers-reduced-motion: reduce) {
     .nav-link,
     .pv-nav-book,
-    .pv-home-tile,
     .service-card,
     .btn-pink,
     .btn-gold {
