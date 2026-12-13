@@ -1,126 +1,97 @@
 
 
 # Pink Venom Beauty Studio
-
-COP2822C - Assignment 6: Deploy Your Portfolio Website
+**COP2822C – Web Technologies**  
+**Assignment 7B – Final Capstone Project**
 
 ## Project Description
+Pink Venom Beauty Studio is a luxury beauty studio website that I developed using HTML, CSS, JavaScript, and Bootstrap. I expanded my original single-page application by adding an interactive lash collection powered by the GitHub REST API.
 
-Pink Venom Beauty Studio is a luxury beauty studio
-website that I created using HTML, CSS, JavaScript,
-and Bootstrap.
+The website has a black, dark hot pink, and gold color scheme, custom salon artwork, and responsive layouts for desktop, tablet, and mobile devices.
 
-I originally built this website as a single-page
-application for Assignment 5. For Assignment 6,
-I added a portfolio section and published the
-website online using GitHub Pages.
-
-The website uses a black, deep hot pink, and gold
-color theme with elegant cursive fonts.
+## Project Goals
+My goal was to create a visually appealing and interactive website that demonstrates component-based design, API integration, responsive styling, JavaScript functionality, and deployment.
 
 ## Website Features
+- **Home:** Luxury Pink Venom homepage with salon artwork and clickable beauty service pictures.
+- **Services:** Beauty service descriptions, pricing, and additional details.
+- **About:** Information about Pink Venom Beauty Studio.
+- **Portfolio:** Highlights my web development project and skills.
+- **Products:** Displays the beauty studio's product section.
+- **Booking:** Provides an appointment-related section.
+- **Lash Looks:** An interactive collection of 11 lash styles with individual pictures, names, descriptions, and Previous and Next buttons.
 
-The website includes four sections:
+Users can switch between website sections without reloading the page.
 
-- Home: Introduces Pink Venom Beauty Studio.
-- Services: Displays beauty services and prices.
-- About: Shares information about the studio.
-- Portfolio: Showcases my project and web design skills.
+## API Integration
+The Lash Look Collection uses JavaScript's `fetch()` function to request `lashes.json` through the GitHub REST API.
 
-Users can switch between sections without
-reloading the page.
+The API returns file information and Base64-encoded content. JavaScript decodes the content, converts it into JSON data, and dynamically displays the lash collection.
 
-The View Details buttons also display additional
-information about each beauty service.
+Each lash look includes a name, style, image path, and description. Visitors can browse the 11 styles using the Previous and Next buttons.
 
-## Reusable Components
+The application includes loading indicators, image error handling, and backup data if the API is temporarily unavailable.
 
-I used JavaScript functions to organize the website.
+**API endpoint:**  
+https://api.github.com/repos/botswanajohnson/pink-venom-beauty-studio-capstone/contents/lashes.json
 
-- createHeader() creates the navigation bar.
-- createServiceCard() creates reusable service cards.
-- showHome() displays the homepage.
-- showServices() displays the available services.
-- showAbout() displays information about the studio.
-- showPortfolio() displays my portfolio section.
-- createFooter() creates the footer.
+## Responsive Design and Accessibility
+I used CSS media queries and Bootstrap to adjust the website for different screen sizes.
 
-## State Management
+The mobile homepage displays the four original luxury service images in a two-column layout. I also adjusted the lash gallery so the image, information, and navigation buttons are easier to view together.
 
-I used a variable called currentPage to track
-which section the user is viewing.
-
-The renderPage() function updates the displayed
-content when a navigation button is clicked.
-
-This allows the website to change sections
-without refreshing the browser.
-
-## UI/UX Design
-
-I chose black, deep hot pink, and gold to create
-a luxurious and professional beauty studio design.
-
-I used cursive fonts for headings and simple fonts
-for descriptions and buttons to keep the website
-easy to read.
-
-I also used consistent colors, spacing, and
-reusable cards to make the design organized.
-
-Bootstrap and CSS media queries help the website
-adjust to desktop and mobile screen sizes.
+The website includes descriptive image text, keyboard focus styling, readable fonts, and interactive buttons.
 
 ## Technologies Used
-
 - HTML5
 - CSS3
 - JavaScript
-- Bootstrap
+- Bootstrap 5
+- JSON
+- GitHub REST API
+- JavaScript Fetch API
 - Google Fonts
-- GitHub
+- Visual Studio Code
+- Git and GitHub
 - GitHub Pages
 
-## Deployment Steps
+## Project Files
+- `index.html` – Main website structure and linked resources.
+- `style.css` – Main styling and responsive layouts.
+- `script.js` – Website components and page navigation.
+- `lash-viewer.css` – Lash gallery styling.
+- `lash-viewer.js` – API integration and interactive lash viewer.
+- `lashes.json` – Data for the 11 lash styles.
+- `images/` – Homepage and salon artwork.
+- `images/lashes/` – All 11 individual lash pictures.
+- `README.md` – Project documentation.
 
-1. Created a GitHub repository.
-2. Uploaded the HTML, CSS, JavaScript, and README files.
-3. Saved the project changes using GitHub commits.
-4. Opened the repository Settings.
-5. Selected Pages from the settings menu.
-6. Selected Deploy from a branch.
-7. Chose the main branch and /(root) folder.
-8. Saved the settings to publish the website.
-9. Opened the live website and tested the layout.
+## Deployment
+I published my capstone project using GitHub Pages.
+
+1. Created a separate GitHub repository for the capstone.
+2. Uploaded the website files, images, JavaScript, CSS, and JSON data.
+3. Used GitHub commits to document development progress.
+4. Opened the repository's Settings and selected Pages.
+5. Selected **Deploy from a branch**, using `main` and `/(root)`.
+6. Published the website and tested it online.
+
+## Testing
+I tested the website's navigation, interactive gallery, image loading, and desktop and mobile layouts.
+
+I also used Microsoft Edge Developer Tools to inspect the Network panel and confirm that the lash viewer sends a request to the GitHub REST API endpoint.
 
 ## Live Website
-
-https://botswanajohnson.github.io/pink-venom-beauty-studio/
+https://botswanajohnson.github.io/pink-venom-beauty-studio-capstone/
 
 ## GitHub Repository
-
-https://github.com/botswanajohnson/pink-venom-beauty-studio
-
-## Project Files
-
-- index.html - Main website structure
-- style.css - Colors, fonts, and responsive styling
-- script.js - Components and interactive features
-- README.md - Project documentation
+https://github.com/botswanajohnson/pink-venom-beauty-studio-capstone
 
 ## Reflection
+For my final capstone, I wanted to build on the Pink Venom Beauty Studio website while introducing more advanced web development features.
 
-For this assignment, I focused on creating a
-professional and visually appealing website.
-I chose a black, deep hot pink, and gold color
-scheme to give Pink Venom Beauty Studio a luxury
-appearance. I used cursive fonts for the headings
-and clean fonts for the navigation and descriptions
-to improve readability.
+One of the biggest challenges was organizing the lash images and ensuring their paths matched the JSON data and project folders. I also improved the mobile layout so the original beauty service pictures display correctly on smaller screens.
 
-I also focused on spacing, reusable components,
-and responsive design so the website would be easy
-to navigate on desktop and mobile devices.
-Deploying the website through GitHub Pages helped
-me learn how to publish a project online and track
-changes using version control.
+This project helped me practice working with APIs, dynamically updating webpage content, troubleshooting JavaScript and image errors, developing responsive layouts, and publishing a website through GitHub Pages.
+
+I am proud of the progress from my original single-page application to a more interactive and responsive capstone website.
