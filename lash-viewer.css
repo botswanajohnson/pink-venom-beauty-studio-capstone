@@ -216,3 +216,33 @@
         transition: none;
     }
 }
+
+/* Compact Lash Gallery - Keep Buttons Visible */
+
+.pv-lash-display {
+    padding: 16px 20px 18px;
+}
+
+.pv-lash-image-frame {
+    height: 170px;
+    min-height: 0;
+}
+
+#pv-lash-image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.pv-lash-counter {
+    margin: 10px 0 2px;
+}
+
+.pv-lash-page h2.pv-lash-name {
+    font-size: clamp(38px, 5vw, 52px);
+    margin: 2px 0;
+}
+
+.pv-lash-description {
+    margin-bottom: 12px;
+}
