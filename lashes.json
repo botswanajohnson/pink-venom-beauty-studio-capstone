@@ -1,0 +1,82 @@
+
+
+
+[
+  {
+    "id": 1,
+    "name": "Venom Vixen",
+    "style": "D Curl Wispy Volume",
+    "image": "images/lashes/venom-vixen.png",
+    "description": "Bold curl with a wispy, full finish."
+  },
+  {
+    "id": 2,
+    "name": "Toxic Temptation",
+    "style": "D & C Curl Wispy Volume",
+    "image": "images/lashes/toxic-temptation.png",
+    "description": "Full, fluffy and effortlessly glam."
+  },
+  {
+    "id": 3,
+    "name": "Sweet Venom",
+    "style": "Natural Wispy",
+    "image": "images/lashes/sweet-venom.png",
+    "description": "Soft, lightweight and natural."
+  },
+  {
+    "id": 4,
+    "name": "Doll Bite",
+    "style": "Wispy Doll Eye",
+    "image": "images/lashes/doll-bite.png",
+    "description": "Fluffy, rounded and eye-opening."
+  },
+  {
+    "id": 5,
+    "name": "Viper's Kiss",
+    "style": "Wispy Cat Eye",
+    "image": "images/lashes/vipers-kiss.png",
+    "description": "Lifted and elongated for a sleek look."
+  },
+  {
+    "id": 6,
+    "name": "Serpent Seduction",
+    "style": "Wispy Squirrel Eye",
+    "image": "images/lashes/serpent-seduction.png",
+    "description": "Full in the center with a flirty lift."
+  },
+  {
+    "id": 7,
+    "name": "Hypnotic Gaze",
+    "style": "Wispy Open Eye",
+    "image": "images/lashes/hypnotic-gaze.png",
+    "description": "Light, airy and beautifully spaced."
+  },
+  {
+    "id": 8,
+    "name": "Poison Princess",
+    "style": "Super Wispy Mix",
+    "image": "images/lashes/poison-princess.png",
+    "description": "Maximum texture with a soft, wispy flow."
+  },
+  {
+    "id": 9,
+    "name": "Sweet Poison",
+    "style": "Wispy D Curl Mix",
+    "image": "images/lashes/sweet-poison.png",
+    "description": "A perfect blend of curl and volume."
+  },
+  {
+    "id": 10,
+    "name": "Deadly Obsession",
+    "style": "Wispy Spikes",
+    "image": "images/lashes/deadly-obsession.png",
+    "description": "Textured, bold and ultra glam."
+  },
+  {
+    "id": 11,
+    "name": "Venom After Dark",
+    "style": "Textured Wispy Volume",
+    "image": "images/lashes/venom-after-dark.png",
+    "description": "Textured, voluminous and ultra glamorous."
+  }
+]
