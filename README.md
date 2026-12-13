@@ -95,3 +95,15 @@ One of the biggest challenges was organizing the lash images and ensuring their 
 This project helped me practice working with APIs, dynamically updating webpage content, troubleshooting JavaScript and image errors, developing responsive layouts, and publishing a website through GitHub Pages.
 
 I am proud of the progress from my original single-page application to a more interactive and responsive capstone website.
+
+
+## How to Run the Project
+
+1. Download or clone the GitHub repository.
+2. Extract the ZIP file if necessary.
+3. Open the project folder in Visual Studio Code.
+4. Open `index.html` using a local web server, such as the VS Code Live Server extension.
+5. Use the navigation menu to explore the website.
+6. Select Lash Looks to browse all 11 lash styles.
+
+An internet connection is needed to load Bootstrap, Google Fonts, and the GitHub REST API.
