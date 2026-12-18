@@ -397,12 +397,10 @@ function showPortfolio() {
                     Bootstrap | UI/UX Design
                 </p>
 
-                <a class="btn btn-gold"
-                   href="https://github.com/botswanajohnson/pink-venom-beauty-studio-capstone"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    View My GitHub Project
-                </a>
+                <p class="text-gold">
+ 
+                Designed and Developed by Botswana Johnson
+                </p>
 
             </div>
 
@@ -481,10 +479,11 @@ function createFooter() {
             </p>
 
             <p>
-                &copy; ${new Date().getFullYear()}
-                Pink Venom Beauty Studio
+              &copy; ${new Date().getFullYear()}
+              Botswana Johnson |
+              Pink Venom Beauty Studio.
+              All Rights Reserved.
             </p>
-
         </div>
     `;
 }
